@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zaineb | Research Portfolio</title>
+    <style>
+        :root { --primary: #2c3e50; --accent: #3498db; --text: #333; }
+        body { font-family: 'Georgia', serif; line-height: 1.7; color: var(--text); display: flex; max-width: 1100px; margin: 0 auto; background: #f4f4f4; }
+        
+        /* Sidebar Styling */
+        sidebar { width: 30%; padding: 40px; background: white; height: 100vh; position: sticky; top: 0; border-right: 1px solid #ddd; }
+        .profile-pic { width: 150px; height: 150px; background: #ccc; border-radius: 50%; margin-bottom: 20px; border: 3px solid var(--primary); }
+        
+        /* Main Content Styling */
+        main { width: 70%; padding: 40px; background: white; }
+        h1, h2 { color: var(--primary); border-bottom: 1px solid #eee; padding-bottom: 10px; }
+        .pub-item { margin-bottom: 25px; padding-left: 15px; border-left: 3px solid var(--accent); }
+        .pub-title { font-weight: bold; font-size: 1.1em; display: block; }
+        .tags { font-size: 0.8em; color: #7f8c8d; font-style: italic; }
+        .btn-pdf { font-size: 0.8em; color: var(--accent); text-decoration: none; border: 1px solid var(--accent); padding: 2px 8px; border-radius: 4px; margin-top: 5px; display: inline-block; }
+    </style>
+</head>
+<body>
+
+<sidebar>
+    <div class="profile-pic"></div> <h2>Zaineb</h2>
+    <p>Researcher in AI & Data Insight</p>
+    <hr>
+    <p><strong>Contact:</strong><br>email@example.com</p>
+    <p><a href="#">Google Scholar</a><br><a href="#">LinkedIn</a></p>
+</sidebar>
+
+<main>
+    <h1>About Me</h1>
+    <p>I am a researcher focused on [Insert your specific field, e.g., Ethical AI and Data Analytics]. My work aims to bridge the gap between technical complexity and human insight.</p>
+
+    <h1>Publications</h1>
+    
+    <div class="pub-item">
+        <span class="pub-title">A Comprehensive Study on A&K Insights (2026)</span>
+        <span class="tags">Keywords: AI, Methodology, Data Ethics</span><br>
+        <a href="papers/paper1.pdf" class="btn-pdf">Download PDF</a>
+    </div>
+
+    <div class="pub-item">
+        <span class="pub-title">The Future of Digital Research (2025)</span>
+        <span class="tags">Keywords: Digital Transformation, Qualitative Analysis</span><br>
+        <a href="papers/paper2.pdf" class="btn-pdf">Download PDF</a>
+    </div>
+</main>
+
+</body>
+</html>
